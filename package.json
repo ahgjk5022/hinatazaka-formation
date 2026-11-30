@@ -1,0 +1,11 @@
+{
+  "name": "hinatazaka-formation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal name-only Hinatazaka46 formation archive for GitHub Pages",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node --check app.js && node scripts/validate.mjs"
+  }
+}

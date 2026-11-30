@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff8fc">
+  <meta name="description" content="日向坂46 formation 個人記錄。以成員姓名呈現每首歌曲的站位，依年份、作品與成員查找。">
+  <title>日向坂46 Formation Archive</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#archive">跳至 Formation</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="Formation Archive 首頁"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>日向坂46<span class="brand-sub">FORMATION ARCHIVE</span></span></a>
+    <nav aria-label="主選單"><a href="#archive" class="nav-active">站位記錄</a><a href="https://www.hinatazaka46.com/s/official/diary/formation/list" target="_blank" rel="noopener noreferrer">官網資料</a><a href="https://github.com/ahgjk5022/hinatazaka-formation" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div><p class="eyebrow">HINATAZAKA46 · PERSONAL COLLECTION</p><h1 id="page-title">FORMATION<span>フォーメーション記録</span></h1><p class="intro">每一首歌，每一個位置。<br>用名字，記下日向坂的隊形。</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="art-row"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-row"><i></i><i></i><i></i><i></i><i></i></div><div class="art-row"><i></i><i class="art-center"></i><i></i></div><span>ひなたの、その場所。</span></div>
+    </section>
+    <section class="archive wrap" id="archive" aria-labelledby="archive-title">
+      <div class="archive-heading"><div><p class="eyebrow">THE ARCHIVE</p><h2 id="archive-title">站位記錄</h2></div><p class="data-date" id="data-date"></p></div>
+      <form class="filters" id="filters" role="search" aria-label="搜尋 Formation">
+        <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr-only">搜尋歌曲或成員</span><input id="search" type="search" placeholder="搜尋歌曲或成員名字" autocomplete="off"><kbd aria-hidden="true">/</kbd></label>
+        <label class="select-field"><span class="sr-only">年份</span><select id="year"><option value="all">所有年份</option></select></label>
+        <label class="select-field"><span class="sr-only">排序</span><select id="sort"><option value="newest">新到舊</option><option value="oldest">舊到新</option></select></label>
+      </form>
+      <div class="results-bar"><p id="result-count" role="status" aria-live="polite">讀取站位資料中…</p><button id="reset" class="text-button" type="button" hidden>清除篩選</button><span class="view-note">觀眾視角 · 上方後列／下方前列</span></div>
+      <div id="formations" aria-busy="true"></div>
+      <noscript><p class="message">請啟用 JavaScript 以顯示 Formation。所有站位資料也可在 GitHub 的 data/formations.json 閱讀。</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><div><strong>日向坂46 FORMATION ARCHIVE</strong><p>個人非官方記錄 · 僅以姓名呈現站位</p></div><p>排列資料參考<a href="https://www.hinatazaka46.com/s/official/diary/formation/list" target="_blank" rel="noopener noreferrer">日向坂46 官方網站</a><br>資料以頁面所示整理日期為準。</p><a href="#page-title">回到頂端</a></footer>
+</body>
+</html>
